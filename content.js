@@ -139,7 +139,7 @@ window.PORTFOLIO_CONTENT = {
             title: "Cobra Tether",
             meta: L("Carrusel · 3 fotos", "Carrusel · 3 fotos", "Carousel · 3 photos"),
             description: L("Fotografia de producte centrada en el detall i la textura.", "Fotografía de producto centrada en detalle y textura.", "Product photography focused on detail and texture."),
-            contributions: [],
+            contributions: [L("Presa", "Toma", "Shoot"), L("Retoc", "Retoque", "Retouch")],
             kind: "photos",
             images: [
               "assets/images/cobra-tether-01.jpg",
@@ -152,7 +152,7 @@ window.PORTFOLIO_CONTENT = {
             title: "DZO Vespid Prime",
             meta: L("Carrusel · 7 fotos", "Carrusel · 7 fotos", "Carousel · 7 photos"),
             description: L("Sèrie de producte del kit d'òptiques DZO Vespid Prime II.", "Serie de producto del kit de ópticas DZO Vespid Prime II.", "Product series featuring the DZO Vespid Prime II lens kit."),
-            contributions: [],
+            contributions: [L("Presa", "Toma", "Shoot"), L("Retoc", "Retoque", "Retouch")],
             kind: "photos",
             images: [
               "assets/images/dzo-05.jpg",
@@ -169,7 +169,7 @@ window.PORTFOLIO_CONTENT = {
             title: "MacBook M5",
             meta: L("Carrusel · 4 fotos", "Carrusel · 4 fotos", "Carousel · 4 photos"),
             description: L("Sèrie visual de l'últim MacBook Pro M5 Max.", "Serie visual del último MacBook Pro M5 Max.", "Visual series featuring the latest MacBook Pro M5 Max."),
-            contributions: [],
+            contributions: [L("Presa", "Toma", "Shoot"), L("Retoc", "Retoque", "Retouch")],
             kind: "photos",
             images: [
               "assets/images/macbook-m5-01.jpg",
@@ -183,7 +183,7 @@ window.PORTFOLIO_CONTENT = {
             title: "Nikon Z8",
             meta: L("Carrusel · 4 fotos", "Carrusel · 4 fotos", "Carousel · 4 photos"),
             description: L("Fotografia de producte de càmera i òptiques de la sèrie Z de Nikon.", "Fotografía de producto de cámara y ópticas de la serie Z de Nikon.", "Product photography of a Nikon Z-series camera and lenses."),
-            contributions: [],
+            contributions: [L("Presa", "Toma", "Shoot"), L("Retoc", "Retoque", "Retouch")],
             kind: "photos",
             images: [
               "assets/images/nikon-z8-03.jpg",
@@ -223,7 +223,7 @@ window.PORTFOLIO_CONTENT = {
             title: "DJ Set · Night of Wolves",
             meta: L("Esdeveniment · 8 fotos", "Evento · 8 fotos", "Event · 8 photos"),
             description: L("Galeria del set Night of Wolves a Tarragona.", "Galería del set Night of Wolves en Tarragona.", "Gallery from the Night of Wolves set in Tarragona."),
-            contributions: [],
+            contributions: [L("Presa", "Toma", "Shoot"), L("Retoc", "Retoque", "Retouch")],
             kind: "photos",
             images: [
               "assets/images/night-of-wolves/dj-set-01.png",
@@ -241,7 +241,7 @@ window.PORTFOLIO_CONTENT = {
             title: L("Rugbi fem. BUC vs Barça", "Rugby Fem. BUC vs Barça", "Women's Rugby · BUC vs Barça"),
             meta: L("Esdeveniment · 6 fotos", "Evento · 6 fotos", "Event · 6 photos"),
             description: L("Selecció del partit BUC vs Barça a la Copa de la Reina de rugbi femení.", "Selección del partido BUC vs Barça en la Copa de la Reina de rugby femenino.", "Selection from the BUC vs Barça match in the women's Copa de la Reina rugby competition."),
-            contributions: [],
+            contributions: [L("Presa", "Toma", "Shoot"), L("Retoc", "Retoque", "Retouch")],
             kind: "photos",
             images: [
               "assets/images/events/rugby-fem-buc-vs-barca/rugby-06.jpg",
@@ -261,7 +261,7 @@ window.PORTFOLIO_CONTENT = {
               "Selección fotográfica de Salou: Festa Al Cel.",
               "Photo selection from Salou: Festa Al Cel."
             ),
-            contributions: [],
+            contributions: [L("Presa", "Toma", "Shoot"), L("Retoc", "Retoque", "Retouch")],
             kind: "photos",
             images: [
               "assets/images/events/salou-festa-al-cel/salou-festa-al-cel-01.jpg",
